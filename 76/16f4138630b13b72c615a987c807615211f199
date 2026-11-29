@@ -1,0 +1,19 @@
+src/item/rich-text-item.ts
+  s_820d4e15506d7a::t_192f3d874854a7 5-23,44-50
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "7616f4138630b13b72c615a987c807615211f199",
+  "prompts": {},
+  "sessions": {
+    "s_820d4e15506d7a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a215e7-420c-7890-96f8-b1fe7defbb92",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "linxi <guoshiquan.gsq@antgroup.com>"
+    }
+  }
+}
