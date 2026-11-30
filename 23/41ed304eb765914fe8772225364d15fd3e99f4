@@ -1,0 +1,19 @@
+src/item/text-item.ts
+  s_4d19e0305a7839::t_8a83d0c095b96c 48-84,151-157
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "2341ed304eb765914fe8772225364d15fd3e99f4",
+  "prompts": {},
+  "sessions": {
+    "s_4d19e0305a7839": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22c9b-fab0-7041-acd7-f8c118782d84",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "linxi <guoshiquan.gsq@antgroup.com>"
+    }
+  }
+}
