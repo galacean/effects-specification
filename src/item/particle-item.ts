@@ -299,7 +299,6 @@ export interface ParticleSystemData extends RendererComponentData {
    * 粒子元素材质渲染属性
    */
   renderer: RendererOptions,
-  trackMatte?: TrackMatteOptions,
   /**
    * 粒子元素发射器形状属性
    */
@@ -353,6 +352,7 @@ export interface ParticleSystemData extends RendererComponentData {
  * 旧版粒子元素渲染属性
  */
 export interface ParticleContent extends Omit<ParticleSystemData, keyof RendererComponentData> {
+  trackMatte?: TrackMatteOptions,
   /**
    * 发射器 transform 变化
    */

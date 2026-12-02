@@ -1,4 +1,5 @@
 import type { EffectsObjectData } from '../effects-object-data';
+import type { TrackMatteOptions } from '../item/base-item';
 
 export interface DataPath {
   id: string,
@@ -13,4 +14,5 @@ export interface ComponentData extends EffectsObjectData {
 export interface RendererComponentData extends ComponentData {
   materials?: DataPath[],
   _priority?: number,
+  trackMatte?: TrackMatteOptions,
 }
