@@ -1,0 +1,23 @@
+src/shape/shape-component-data.ts
+  s_1959265e50472a::t_1ed839bed564a7 3
+src/components/component-data.ts
+  s_1959265e50472a::t_1ed839bed564a7 2,17
+src/item/particle-item.ts
+  s_1959265e50472a::t_1ed839bed564a7 355
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a44dd504f57c868e9753851ec5615423395d41c2",
+  "prompts": {},
+  "sessions": {
+    "s_1959265e50472a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a167e8-3a91-7343-a48b-562f2e9d9a2c",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "澄弈 <chengyi.zzm@gmail.com>"
+    }
+  }
+}
