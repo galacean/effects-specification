@@ -39,7 +39,8 @@ export enum JSONSceneVersion {
   '3_7' = '3.7', // 文本 autoSize、元素子节点
   '3_8' = '3.8', // 支持 UI Control、Multi-mask
   '3_9' = '3.9', // 图层路径蒙版、轨道遮罩、矢量路径修剪
-  'LATEST' = JSONSceneVersion['3_9'],
+  '3_10' = '3.10', // 富文本支持下划线
+  'LATEST' = JSONSceneVersion['3_10'],
 }
 
 /**
