@@ -2,7 +2,7 @@
   "compilerOptions": {
     "target": "ESNext",
     "module": "ESNext",
-    "baseUrl": ".",
+    "rootDir": "src",
     "outDir": "es",
     "allowJs": false,
     "declaration": true,
@@ -10,8 +10,7 @@
     "strict": true,
     "noImplicitAny": true,
     "noImplicitThis": true,
-    "moduleResolution": "node",
-    "downlevelIteration": true,
+    "moduleResolution": "bundler",
     "strictNullChecks": true,
     "noUnusedLocals": true,
     "forceConsistentCasingInFileNames": true,
